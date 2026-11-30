@@ -17,8 +17,8 @@ app.use(express.json());
 const allowedOrigins = [
   "http://localhost:3000", // Local web
   "http://192.168.0.108:5000", // Local backend
-  "https://crm.yourdomain.com", // Production web
-  "https://www.crm.yourdomain.com",
+  "https://devcenter.in", // Production web
+  "https://www.devcenter.in",
 ];
 
 app.use(
