@@ -149,7 +149,7 @@ const Navbar = () => {
             Industries
           </Link>
           <Link
-            href="/blogs"
+            href="/blog"
             className="text-sm font-medium text-neutral-700 hover:text-primary-600"
           >
             Blogs

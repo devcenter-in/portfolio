@@ -42,7 +42,7 @@ export const projectDetails: ProjectDetail[] = [
       "Tailwind CSS",
     ],
     website: "https://afsdesk.com/",
-    heroImage: "/images/projects/afsdesk.jpg",
+    heroImage: "/images/projects/afsdesk.png",
     overview:
       "AFS Desk brings lead management and customer communication into one organized workspace. The platform is designed around business teams, with role-based access and organization-level data management.",
     challenge:
@@ -87,7 +87,7 @@ export const projectDetails: ProjectDetail[] = [
     ],
     website:
       "https://play.google.com/store/apps/details?id=com.devcenter.in.captify",
-    heroImage: "/images/projects/captify.jpg",
+    heroImage: "/images/projects/captify.png",
     overview:
       "Captify is a mobile app concept focused on making creative writing easier. It uses AI-powered generation to help users discover and create quotes and captions for different occasions and social media needs.",
     challenge:
@@ -106,37 +106,37 @@ export const projectDetails: ProjectDetail[] = [
       "A mobile experience built around quick content creation",
       "A foundation for expanding creative AI features",
     ],
-    gallery: ["/images/projects/captify.jpg"],
+    gallery: ["/images/projects/captify.png"],
   },
   {
-    slug: "studio-photoworld",
-    name: "Studio Photoworld",
-    category: "Website / Creative Business",
-    tagline: "A digital presence for a photography business.",
+    slug: "BPTTI-portfolio",
+    name: "Bhagirathi Primary Teachers Training Institute (BPTTI) -- Protfolio",
+    category: "Website / Portfolio",
+    tagline: "A digital presence for Bhagirathi Primary Teachers Training Institute.",
     description:
-      "A website project designed to present a photography brand and its creative work through a clear digital experience.",
+      "A portfolio website for Bhagirathi Primary Teachers Training Institute (BPTTI) to showcase their courses, faculty, achievements and management of attendance data.",
     year: "2026",
     services: ["Website Design", "Frontend Development", "Responsive UI"],
     technologies: ["Next.js", "React", "Tailwind CSS"],
-    heroImage: "/images/projects/photoworld.jpg",
+    heroImage: "/images/projects/BPTTI.png",
     overview:
-      "Studio Photoworld is a website project focused on presenting a photography business online. The experience is intended to help visitors explore the brand and its work.",
+      "Bhagirathi Primary Teachers Training Institute (BPTTI) -- Protfolio is a website project focused on presenting the institute online. The experience is intended to help visitors explore the brand and its work.",
     challenge:
       "Creative businesses need a digital presence that communicates their identity and presents their work clearly across desktop and mobile devices.",
     solution:
       "We created a responsive website experience with a visual-first approach, clear content structure, and layouts designed to work across screen sizes.",
     features: [
       "Responsive website layout",
-      "Photography-focused visual presentation",
+      "Visual-first design approach",
       "Structured content sections",
       "Mobile-friendly browsing experience",
     ],
     outcomes: [
       "A dedicated online presence for the brand",
       "A responsive experience across devices",
-      "A foundation for showcasing photography work",
+      "A foundation for showcasing educational work",
     ],
-    gallery: ["/images/projects/photoworld.jpg"],
+    gallery: ["/images/projects/BPTTI.png"],
   },
 ];
 
